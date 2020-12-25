@@ -18,7 +18,7 @@ And here is a quick summary of the current translation progress:
 
 The "Special Thanks" tab inside the about dialog contains a list of translators who helps translating this program into other languages. You can also check out the list here:
 
-https://github.com/BLumia/pineapple-pictures/blob/master/app/aboutdialog.cpp
+https://github.com/BLumia/pineapple-pictures/blob/master/assets/plain/translators.html
 
 Thanks to these translators for donating their time helping translate the program into other languages!
 
