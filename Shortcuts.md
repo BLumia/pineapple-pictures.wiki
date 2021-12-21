@@ -1,6 +1,6 @@
 Version applied to this wiki:
 
- - Platform: Windows
+ - Platform: Any
  - Version: >= 0.5.3
 
 There are shortcuts available for most of the actions in this application. Since most of the actions are available from the context menu, you can see the related shortcuts next to the action name. Some OS might choose to hide the shortcuts from the menu, in this case, here is a list of shortcuts that can be used in this application.
