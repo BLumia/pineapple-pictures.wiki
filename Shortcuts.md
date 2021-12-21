@@ -10,9 +10,9 @@ List of shortcuts:
 - Open/load image: <kbd>Ctrl + O</kbd>
 - Copy pixmap: <kbd>Ctrl + C</kbd>
 - Paste from clipboard: <kbd>Ctrl + V</kbd>
-- Pan image when zoomed-in: <kbd>Shift + Arrow-keys</kbd>
-- Previous image: <kbd>Arrow ←</kbd> <kbd>PageUp</kbd> <kbd>Mouse Back</kbd>
-- Next image: <kbd>Arrow →</kbd> <kbd>PageDown</kbd> <kbd>Mouse Forward</kbd>
+- Pan image when zoomed-in: <kbd>Shift + Arrow-keys</kbd> / <kbd>Mouse drag</kbd>
+- Previous image: <kbd>Arrow ←</kbd> / <kbd>PageUp</kbd> / <kbd>Mouse Back</kbd>
+- Next image: <kbd>Arrow →</kbd> / <kbd>PageDown</kbd> / <kbd>Mouse Forward</kbd>
 - Open/load image: <kbd>Ctrl + O</kbd>
 - Horizontal flip: <kbd>Ctrl + R</kbd>
 - Image metadata/properties: <kbd>Ctrl + I</kbd>
