@@ -22,4 +22,4 @@ I'm still evaluating the QtApng plugin. It works after some patches are applied,
 
 If you plan to make this application use your own image formats plugin under Windows. be sure to check if the Qt version and compiler ABI matches, and feel free to [open a new discussion thread](https://github.com/BLumia/pineapple-pictures/discussions) if you got any questions about this topic.
 
-\* For Windows binary release version users, *libqpsd* is NOT the one I use to provide PSD format support. The one I used is from *KImageFormats*, though *libqpsd* does provide better PSD image format support than *KImageFormats*.
+\* For Windows binary release version users, *libqpsd* is NOT the one I use to provide PSD format support. The one I used is from *KImageFormats*.
