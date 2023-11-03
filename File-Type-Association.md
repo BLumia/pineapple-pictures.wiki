@@ -9,7 +9,7 @@ Pineapple Pictures is a cross-platform image viewer, and didn't provide any buil
 
 There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/PortableRegistrator), which can help you register any portable app as a default program in Windows, which, of course, include Pineapple Pictures. You can use the built-in `Generic Image-Viewer` to associate basic image file types to Pineapple Pictures. If you want to tweak the default configuration, you can use the following configuration as well:
 
-```
+```xml
     <AppType>
       <Name>Pineapple Pictures</Name>
       <OpenParameters>"%1"</OpenParameters>
