@@ -29,6 +29,7 @@ There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/Portable
         <string>.kra</string>
         <string>.xcf</string>
         <string>.avif</string>
+        <string>.hdr</string>
         <string>.qoi</string>
         <!-- additional image formats version -->
         <string>.apng</string>
