@@ -5,6 +5,11 @@ Version applied to this wiki:
 
 There are shortcuts available for most of the actions in this application. Since most of the actions are available from the context menu, you can see the related shortcuts next to the action name. Some OS might choose to hide the shortcuts from the menu, in this case, here is a list of shortcuts that can be used in this application.
 
+> [!NOTE]
+> *New in versions >= `0.9.0`:*
+>
+> you can add/edit shortcuts for all known actions in the "Settings" dialog.
+
 List of shortcuts:
 
 - Open/load image: <kbd>Ctrl + O</kbd>
