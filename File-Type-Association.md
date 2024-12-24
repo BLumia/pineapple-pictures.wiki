@@ -40,6 +40,10 @@ There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/Portable
 
 To be clear, the list might not exactly match all the formats that Pineapple Pictures supports ([[learn more|Image-Formats-Support]]) and sometimes users might want to omit some suffixes and use other image viewers as well (e.g. use something else for better SVG support). Feel free to edit the gist to fit your own need.
 
+## macOS
+
+It seems there are no solution to batch setting file type association, so you need to do it manually for each types that you want to associate. Please read: [Choose an app to open a file on Mac - Apple Support](https://support.apple.com/guide/mac-help/choose-an-app-to-open-a-file-on-mac-mh35597/mac)
+
 ## Linux
 
 By default, Pineapple Pictures ships a [`net.blumia.pineapple-pictures.desktop`](https://github.com/BLumia/pineapple-pictures/blob/master/dist/net.blumia.pineapple-pictures.desktop#L10) file which already contained a list of MIME-types that are supported by the application. Since users might install additional Qt image-formats plugins from their favorite package manager, the formats beyond the list will be need to associated manually.
