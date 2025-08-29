@@ -1,8 +1,7 @@
 Version applied to this wiki:
 
  - Platform: Any
- - Version: Any
- - Suggested Version: >= 1.2.0
+ - Version: >= 1.2.0
 
 Long image mode is a mode that auto fit the image by its width if it's height is way too longer than width, or fit the image by its height if it's width is way too longer than height. This can be handy to browse images for *scrolling screenshots*, *panoramic photographs* and other similar image materials which its one side is significantly longer than its another side (e.g. [Super Mario Bros level maps](https://nesmaps.com/maps/SuperMarioBrothers/SuperMarioBrosMap1-1.png)).
 
