@@ -53,7 +53,7 @@ There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/Portable
 
 To be clear, the `default-assoc.pacfg`\* configuration file and the sample XML file list above *might* not exactly match all the formats that Pineapple Pictures supports ([[learn more|Image-Formats-Support]]) and sometimes users might want to omit some suffixes and use other image viewers as well (e.g. use something else for better SVG support). You can get a full list of supported formats via the `--supported-image-formats` command line option, and feel free to edit the gist to fit your own need.
 
-\* _The list of formats is defined in `default-assoc.pacfg`, which is an INI-format configuration file. You don't need to edit it in most of the cases, but by any chance you need to do so, you can read the format documentation at [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager)_
+\* _The list of formats used by `passoc.exe` is defined in `default-assoc.pacfg`, which is an INI-format configuration file. You don't need to edit it in most of the cases, but by any chance you need to do so, you can read the format documentation at [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager)_
 
 ## macOS
 
