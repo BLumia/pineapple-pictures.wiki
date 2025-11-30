@@ -2,11 +2,23 @@ Version applied to this wiki:
 
  - Platform: Any
  - Version: Any
+ - Suggested Version: >= 1.3.0
 
-Pineapple Pictures is a cross-platform image viewer, and didn't provide any built-in ways to manage file type association on all platforms. Thus, you are on your own to handle file-type associations, which is a tedious job to do manually. This wiki provides some solutions that you can use.
+Pineapple Pictures is a cross-platform image viewer, it's likely user need to associate the program as a "default app" for some image file types. This Wiki covers about how do do this on different operate systems.
 
-## Windows
+## Windows.
 
+Doing this manually can be a tedious work. Thus since Pineapple Pictures 1.3.0, we provided a helper utility program called `passoc.exe` alongside of our main program `ppic.exe`, which helps you do exactly that.
+
+You'll notice there are `passoc.exe` and `default-assoc.pacfg`\* alongside of our main program `ppic.exe`. If that's the case, simply double-click `passoc.exe` will brings up a dialog that shows up a list of formats that Pineapple Pictures is supported, then simply click "Check All" (or check the one you want to register manually) and then click "Register Association", it will be done.
+
+Please note that due to Windows 10+ limitation, if you already associate some of the file types to other program, we cannot directly modify the existing file association to Pineapple Pictures. You will need to click "System Settings" button and modify the file type association in Windows' Settings dialog.
+
+When you want to uninstall/unregister the file association, simply uncheck all and then click "Register Association", it will remove the related registry from your system, and then you're free to simply delete the program.
+
+The full source code of `passoc.exe` is also available to download/review/re-use if preferred, see [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager). If for some reason you don't want to use `passoc.exe`, there are alternative solutions as well, the following is an example using a 3rd-party tool called "PORTABLE Registrator" (which is the one that we originally suggest to use when we don't have `passoc.exe`):
+
+<details>
 There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/PortableRegistrator), which can help you register any portable app as a default program in Windows, which, of course, include Pineapple Pictures. You can use the built-in `Generic Image-Viewer` to associate basic image file types to Pineapple Pictures. If you want to tweak the default configuration, you can use the following configuration as well:
 
 ```xml
@@ -37,8 +49,11 @@ There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/Portable
       </FileAssociations>
     </AppType>
 ```
+</details>
 
-To be clear, the list might not exactly match all the formats that Pineapple Pictures supports ([[learn more|Image-Formats-Support]]) and sometimes users might want to omit some suffixes and use other image viewers as well (e.g. use something else for better SVG support). Feel free to edit the gist to fit your own need.
+To be clear, the `default-assoc.pacfg`\* configuration file and the sample XML file list above *might* not exactly match all the formats that Pineapple Pictures supports ([[learn more|Image-Formats-Support]]) and sometimes users might want to omit some suffixes and use other image viewers as well (e.g. use something else for better SVG support). You can get a full list of supported formats via the `--supported-image-formats` command line option, and feel free to edit the gist to fit your own need.
+
+\* _The list of formats is defined in `default-assoc.pacfg`, which is an INI-format configuration file. You don't need to edit it in most of the cases, but by any chance you need to do so, you can read the format documentation at [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager)_
 
 ## macOS
 
