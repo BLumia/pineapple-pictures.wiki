@@ -19,6 +19,7 @@ When you want to uninstall/unregister the file association, simply uncheck all a
 The full source code of `passoc.exe` is also available to download/review/re-use if preferred, see [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager). If for some reason you don't want to use `passoc.exe`, there are alternative solutions as well, the following is an example using a 3rd-party tool called "PORTABLE Registrator" (which is the one that we originally suggest to use when we don't have `passoc.exe`):
 
 <details>
+
 There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/PortableRegistrator), which can help you register any portable app as a default program in Windows, which, of course, include Pineapple Pictures. You can use the built-in `Generic Image-Viewer` to associate basic image file types to Pineapple Pictures. If you want to tweak the default configuration, you can use the following configuration as well:
 
 ```xml
