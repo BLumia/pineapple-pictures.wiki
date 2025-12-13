@@ -15,11 +15,6 @@ You'll notice there are `passoc.exe` and `default-assoc.pacfg`\* alongside of ou
 > [!NOTE]
 > Due to Windows 10+ limitation, if you already associate some of the file types to other program, we cannot directly modify the existing file association to Pineapple Pictures. You will need to click "System Settings" button and modify the file type association in Windows' Settings dialog.
 
-> [!NOTE]
-> Associate file formats will also update the file format's icon, which if you did it manually previously, will use the program's icon by default. If you previously manually associate `ppic.exe` to some file extensions/formats and then using `passoc.exe` to re-associate it with `ppic.exe`, the file icon might not be changed.
->
-> Assume you previously have associated `jpg` to it *manually*, to resolve this issue, you can open `regedit`, go to `HKCU\Software\Classes\jpg_auto_file`, and remove the `jpg_auto_file` entries completely, then simply using `passoc.exe` to re-associate will be fine.
-
 When you want to uninstall/unregister the file association, simply uncheck all and then click "Register Association", it will remove the related registry from your system, and then you're free to simply delete the program.
 
 The full source code of `passoc.exe` is also available to download/review/re-use if preferred, see [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager). If for some reason you don't want to use `passoc.exe`, there are alternative solutions as well, the following is an example using a 3rd-party tool called "PORTABLE Registrator" (which is the one that we originally suggest to use when we don't have `passoc.exe`):
