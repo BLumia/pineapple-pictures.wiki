@@ -6,7 +6,9 @@ Version applied to this wiki:
 
 Pineapple Pictures is a cross-platform image viewer, it's likely user need to associate the program as a "default app" for some image file types. This Wiki covers about how do do this on different operate systems.
 
-## Windows.
+## Windows
+
+### The Portable (zip) Version
 
 Doing this manually can be a tedious work. Thus since Pineapple Pictures 1.3.0, we provided a helper utility program called `passoc.exe` alongside of our main program `ppic.exe`, which helps you do exactly that.
 
@@ -56,6 +58,10 @@ There is a tool named [PORTABLE Registrator](https://github.com/SiL3NC3/Portable
 To be clear, the `default-assoc.pacfg`\* configuration file and the sample XML file list above *might* not exactly match all the formats that Pineapple Pictures supports ([[learn more|Image-Formats-Support]]) and sometimes users might want to omit some suffixes and use other image viewers as well (e.g. use something else for better SVG support). You can get a full list of supported formats via the `--supported-image-formats` command line option, and feel free to edit the gist to fit your own need.
 
 \* _The list of formats used by `passoc.exe` is defined in `default-assoc.pacfg`, which is an INI-format configuration file. You don't need to edit it in most of the cases, but by any chance you need to do so, you can read the format documentation at [BLumia/pineapple-assoc-manager](https://github.com/BLumia/pineapple-assoc-manager)_
+
+### The Microsoft Store Version
+
+[The Microsoft Store version](https://apps.microsoft.com/store/detail/9MXGX66VVGJP) has declared file type associations out-of-the-box, simply select Pineapple Pictures as your default viewer of a format when prompted would be fine. Note that the declared file type associations only limited to frequency-used formats instead of *all* known formats. If you believe a format should be added to the default supported format list, please feel free to file a bug.
 
 ## macOS
 
