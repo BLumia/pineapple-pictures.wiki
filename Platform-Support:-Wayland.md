@@ -24,3 +24,11 @@ Possible ongoing protocol to add such ability to Wayland protocols: [ext-zones](
 On Wayland, application cannot control where to display the application window.
 
 Possible ongoing protocol to add such ability to Wayland protocols: [ext-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
+
+### Built-in close-window animation doesn't play properly
+
+Transparency change animation should work properly, but position change animation won't work.
+
+On Wayland, application cannot control where to display the application window.
+
+Possible ongoing protocol to add such ability to Wayland protocols: [ext-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
