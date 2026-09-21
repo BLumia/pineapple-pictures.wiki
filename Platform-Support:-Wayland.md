@@ -17,13 +17,13 @@ Possible ongoing protocol to add such ability to Wayland protocols: [xdg-topleve
 
 You may facing issue that you double-clicked a file to open it with Pineapple Picture at your secondary monitor, but the picture window shows up at your primary monitor. This is due to Wayland does not allow application detect which monitor the cursor is currently at, thus we have no way to implement such feature.
 
-Possible ongoing protocol to add such ability to Wayland protocols: [ext-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
+Possible ongoing protocol to add such ability to Wayland protocols: [xx-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
 
 ### Window might not appear at the center of the screen
 
 On Wayland, application cannot control where to display the application window.
 
-Possible ongoing protocol to add such ability to Wayland protocols: [ext-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
+Possible ongoing protocol to add such ability to Wayland protocols: [xx-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
 
 ### Built-in close-window animation doesn't play properly
 
@@ -31,4 +31,4 @@ Transparency change animation should work properly, but position change animatio
 
 On Wayland, application cannot control where to display the application window.
 
-Possible ongoing protocol to add such ability to Wayland protocols: [ext-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
+Possible ongoing protocol to add such ability to Wayland protocols: [xx-zones](https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/264)
